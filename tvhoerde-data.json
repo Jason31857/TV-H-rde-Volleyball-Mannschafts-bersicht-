@@ -6,30 +6,38 @@
     "tabelle": [
       {
         "rank": 1,
-        "name": "TV Jahn Rheine",
+        "name": "SV Blau-Weiß Aasee II",
         "sp": "▲",
-        "s": "6",
+        "s": "7",
         "pkt": "15",
         "current": false
       },
       {
         "rank": 2,
-        "name": "VoR Paderborn II",
+        "name": "TV Jahn Rheine",
         "sp": "△",
+        "s": "6",
+        "pkt": "15",
+        "current": false
+      },
+      {
+        "rank": 3,
+        "name": "VoR Paderborn II",
+        "sp": "",
         "s": "6",
         "pkt": "13",
         "current": false
       },
       {
-        "rank": 3,
+        "rank": 4,
         "name": "Gütersloher TV",
         "sp": "",
-        "s": "6",
+        "s": "7",
         "pkt": "12",
         "current": false
       },
       {
-        "rank": 4,
+        "rank": 5,
         "name": "1. VV Holzwickede",
         "sp": "",
         "s": "6",
@@ -37,15 +45,15 @@
         "current": false
       },
       {
-        "rank": 5,
-        "name": "SV Blau-Weiß Aasee II",
+        "rank": 6,
+        "name": "RC Sorpesee II",
         "sp": "",
-        "s": "5",
-        "pkt": "9",
+        "s": "7",
+        "pkt": "8",
         "current": false
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "TSC Gievenbeck",
         "sp": "",
         "s": "6",
@@ -53,26 +61,18 @@
         "current": false
       },
       {
-        "rank": 7,
-        "name": "SG DJK Delbrück/VfB Schloß Holte",
-        "sp": "",
-        "s": "6",
-        "pkt": "6",
-        "current": false
-      },
-      {
         "rank": 8,
-        "name": "RC Sorpesee II",
+        "name": "SG DJK Delbrück/VfB Schloß Holte",
         "sp": "▽",
         "s": "6",
-        "pkt": "5",
+        "pkt": "6",
         "current": false
       },
       {
         "rank": 9,
         "name": "TSC Gievenbeck II",
         "sp": "▼",
-        "s": "6",
+        "s": "7",
         "pkt": "5",
         "current": false
       },
@@ -80,7 +80,7 @@
         "rank": 10,
         "name": "Telekom Post SV Bielefeld",
         "sp": "▼",
-        "s": "5",
+        "s": "6",
         "pkt": "4",
         "current": false
       }
@@ -121,8 +121,8 @@
         "rank": 4,
         "name": "TuS Iserlohn",
         "sp": "",
-        "s": "4",
-        "pkt": "6",
+        "s": "5",
+        "pkt": "9",
         "current": false
       },
       {
@@ -137,7 +137,7 @@
         "rank": 6,
         "name": "Letmather TV II",
         "sp": "",
-        "s": "4",
+        "s": "5",
         "pkt": "5",
         "current": false
       },
@@ -294,8 +294,8 @@
         "rank": 1,
         "name": "TuS Saxonia Münster II",
         "sp": "▲",
-        "s": "6",
-        "pkt": "15",
+        "s": "7",
+        "pkt": "18",
         "current": false
       },
       {
@@ -366,7 +366,7 @@
         "rank": 10,
         "name": "TVE Vogelsang",
         "sp": "▼",
-        "s": "6",
+        "s": "7",
         "pkt": "2",
         "current": false
       }
