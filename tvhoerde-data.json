@@ -6,17 +6,17 @@
     "tabelle": [
       {
         "rank": 1,
-        "name": "SV Blau-Weiß Aasee II",
+        "name": "TV Jahn Rheine",
         "sp": "▲",
         "s": "7",
-        "pkt": "15",
+        "pkt": "18",
         "current": false
       },
       {
         "rank": 2,
-        "name": "TV Jahn Rheine",
+        "name": "SV Blau-Weiß Aasee II",
         "sp": "△",
-        "s": "6",
+        "s": "7",
         "pkt": "15",
         "current": false
       },
@@ -24,7 +24,7 @@
         "rank": 3,
         "name": "VoR Paderborn II",
         "sp": "",
-        "s": "6",
+        "s": "7",
         "pkt": "13",
         "current": false
       },
@@ -40,12 +40,20 @@
         "rank": 5,
         "name": "1. VV Holzwickede",
         "sp": "",
-        "s": "6",
+        "s": "7",
         "pkt": "12",
         "current": false
       },
       {
         "rank": 6,
+        "name": "TSC Gievenbeck",
+        "sp": "",
+        "s": "7",
+        "pkt": "9",
+        "current": false
+      },
+      {
+        "rank": 7,
         "name": "RC Sorpesee II",
         "sp": "",
         "s": "7",
@@ -53,35 +61,27 @@
         "current": false
       },
       {
-        "rank": 7,
-        "name": "TSC Gievenbeck",
-        "sp": "",
-        "s": "6",
-        "pkt": "6",
-        "current": false
-      },
-      {
         "rank": 8,
-        "name": "SG DJK Delbrück/VfB Schloß Holte",
+        "name": "Telekom Post SV Bielefeld",
         "sp": "▽",
-        "s": "6",
-        "pkt": "6",
+        "s": "7",
+        "pkt": "7",
         "current": false
       },
       {
         "rank": 9,
-        "name": "TSC Gievenbeck II",
+        "name": "SG DJK Delbrück/VfB Schloß Holte",
         "sp": "▼",
         "s": "7",
-        "pkt": "5",
+        "pkt": "6",
         "current": false
       },
       {
         "rank": 10,
-        "name": "Telekom Post SV Bielefeld",
+        "name": "TSC Gievenbeck II",
         "sp": "▼",
-        "s": "6",
-        "pkt": "4",
+        "s": "7",
+        "pkt": "5",
         "current": false
       }
     ],
@@ -97,8 +97,8 @@
         "rank": 1,
         "name": "VfL Bad Berleburg",
         "sp": "▲",
-        "s": "5",
-        "pkt": "13",
+        "s": "6",
+        "pkt": "16",
         "current": false
       },
       {
@@ -129,7 +129,7 @@
         "rank": 5,
         "name": "VSC Dortmund",
         "sp": "",
-        "s": "5",
+        "s": "6",
         "pkt": "5",
         "current": false
       },
@@ -143,18 +143,18 @@
       },
       {
         "rank": 7,
-        "name": "TV Hoffnung Littfeld",
+        "name": "VV Schwerte IV",
         "sp": "▽",
-        "s": "4",
-        "pkt": "3",
+        "s": "5",
+        "pkt": "4",
         "current": false
       },
       {
         "rank": 8,
-        "name": "VV Schwerte IV",
+        "name": "TV Hoffnung Littfeld",
         "sp": "▼",
-        "s": "4",
-        "pkt": "1",
+        "s": "5",
+        "pkt": "3",
         "current": false
       }
     ],
@@ -302,64 +302,64 @@
         "rank": 2,
         "name": "SG Sendenhorst",
         "sp": "△",
-        "s": "6",
-        "pkt": "13",
+        "s": "7",
+        "pkt": "15",
         "current": false
       },
       {
         "rank": 3,
-        "name": "TB Höntrop",
+        "name": "TuS Iserlohn",
         "sp": "",
-        "s": "5",
-        "pkt": "11",
+        "s": "7",
+        "pkt": "12",
         "current": false
       },
       {
         "rank": 4,
-        "name": "TuS Saxonia Münster III",
+        "name": "Hammer SportClub",
         "sp": "",
-        "s": "6",
-        "pkt": "10",
+        "s": "7",
+        "pkt": "12",
         "current": false
       },
       {
         "rank": 5,
-        "name": "Hammer SportClub",
+        "name": "TB Höntrop",
         "sp": "",
         "s": "6",
-        "pkt": "9",
+        "pkt": "11",
         "current": false
       },
       {
         "rank": 6,
-        "name": "TuS Iserlohn",
+        "name": "TuS Saxonia Münster III",
         "sp": "",
-        "s": "6",
-        "pkt": "9",
+        "s": "7",
+        "pkt": "10",
         "current": false
       },
       {
         "rank": 7,
         "name": "TuS Meinerzhagen",
         "sp": "",
-        "s": "6",
-        "pkt": "7",
+        "s": "7",
+        "pkt": "9",
         "current": false
       },
       {
         "rank": 8,
         "name": "TV Hörde III",
         "sp": "▽",
-        "s": "6",
-        "pkt": "6",
+        "s": "7",
+        "pkt": "7",
         "current": true
       },
       {
         "rank": 9,
         "name": "TSC Gievenbeck III",
         "sp": "▼",
-        "s": "5",
-        "pkt": "5",
+        "s": "6",
+        "pkt": "6",
         "current": false
       },
       {
@@ -383,24 +383,24 @@
         "rank": 1,
         "name": "VC Marl",
         "sp": "▲",
-        "s": "6",
-        "pkt": "14",
+        "s": "7",
+        "pkt": "17",
         "current": false
       },
       {
         "rank": 2,
         "name": "SV Blau-Weiß Aasee II",
         "sp": "△",
-        "s": "5",
-        "pkt": "13",
+        "s": "6",
+        "pkt": "16",
         "current": false
       },
       {
         "rank": 3,
         "name": "SG Everswinkel-Sendenhorst",
         "sp": "",
-        "s": "5",
-        "pkt": "12",
+        "s": "6",
+        "pkt": "13",
         "current": false
       },
       {
@@ -413,15 +413,15 @@
       },
       {
         "rank": 5,
-        "name": "Bocholter WSV",
+        "name": "TuS Saxonia Münster IV",
         "sp": "",
-        "s": "5",
-        "pkt": "6",
+        "s": "7",
+        "pkt": "9",
         "current": false
       },
       {
         "rank": 6,
-        "name": "TuS Saxonia Münster IV",
+        "name": "Bocholter WSV",
         "sp": "",
         "s": "6",
         "pkt": "6",
@@ -431,15 +431,15 @@
         "rank": 7,
         "name": "Raesfelder VG",
         "sp": "▽",
-        "s": "5",
-        "pkt": "4",
+        "s": "6",
+        "pkt": "6",
         "current": false
       },
       {
         "rank": 8,
         "name": "TV Westfalia Epe",
         "sp": "▼",
-        "s": "4",
+        "s": "5",
         "pkt": "2",
         "current": false
       },
@@ -447,7 +447,7 @@
         "rank": 9,
         "name": "TSC Gievenbeck IV",
         "sp": "▼",
-        "s": "4",
+        "s": "5",
         "pkt": "0",
         "current": false
       }
