@@ -24,7 +24,7 @@
         "rank": 3,
         "name": "VoR Paderborn II",
         "sp": "",
-        "s": "7",
+        "s": "8",
         "pkt": "13",
         "current": false
       },
@@ -46,26 +46,26 @@
       },
       {
         "rank": 6,
-        "name": "TSC Gievenbeck",
+        "name": "RC Sorpesee II",
         "sp": "",
-        "s": "7",
-        "pkt": "9",
+        "s": "8",
+        "pkt": "11",
         "current": false
       },
       {
         "rank": 7,
-        "name": "RC Sorpesee II",
+        "name": "Telekom Post SV Bielefeld",
         "sp": "",
-        "s": "7",
-        "pkt": "8",
+        "s": "8",
+        "pkt": "10",
         "current": false
       },
       {
         "rank": 8,
-        "name": "Telekom Post SV Bielefeld",
+        "name": "TSC Gievenbeck",
         "sp": "▽",
         "s": "7",
-        "pkt": "7",
+        "pkt": "9",
         "current": false
       },
       {
@@ -80,7 +80,7 @@
         "rank": 10,
         "name": "TSC Gievenbeck II",
         "sp": "▼",
-        "s": "7",
+        "s": "8",
         "pkt": "5",
         "current": false
       }
@@ -129,8 +129,8 @@
         "rank": 5,
         "name": "VSC Dortmund",
         "sp": "",
-        "s": "6",
-        "pkt": "5",
+        "s": "7",
+        "pkt": "8",
         "current": false
       },
       {
@@ -153,7 +153,7 @@
         "rank": 8,
         "name": "TV Hoffnung Littfeld",
         "sp": "▼",
-        "s": "5",
+        "s": "6",
         "pkt": "3",
         "current": false
       }
@@ -294,20 +294,36 @@
         "rank": 1,
         "name": "TuS Saxonia Münster II",
         "sp": "▲",
-        "s": "7",
-        "pkt": "18",
+        "s": "8",
+        "pkt": "21",
         "current": false
       },
       {
         "rank": 2,
         "name": "SG Sendenhorst",
         "sp": "△",
-        "s": "7",
+        "s": "8",
         "pkt": "15",
         "current": false
       },
       {
         "rank": 3,
+        "name": "TB Höntrop",
+        "sp": "",
+        "s": "7",
+        "pkt": "14",
+        "current": false
+      },
+      {
+        "rank": 4,
+        "name": "TuS Saxonia Münster III",
+        "sp": "",
+        "s": "8",
+        "pkt": "13",
+        "current": false
+      },
+      {
+        "rank": 5,
         "name": "TuS Iserlohn",
         "sp": "",
         "s": "7",
@@ -315,7 +331,7 @@
         "current": false
       },
       {
-        "rank": 4,
+        "rank": 6,
         "name": "Hammer SportClub",
         "sp": "",
         "s": "7",
@@ -323,26 +339,10 @@
         "current": false
       },
       {
-        "rank": 5,
-        "name": "TB Höntrop",
-        "sp": "",
-        "s": "6",
-        "pkt": "11",
-        "current": false
-      },
-      {
-        "rank": 6,
-        "name": "TuS Saxonia Münster III",
-        "sp": "",
-        "s": "7",
-        "pkt": "10",
-        "current": false
-      },
-      {
         "rank": 7,
         "name": "TuS Meinerzhagen",
         "sp": "",
-        "s": "7",
+        "s": "8",
         "pkt": "9",
         "current": false
       },
@@ -350,7 +350,7 @@
         "rank": 8,
         "name": "TV Hörde III",
         "sp": "▽",
-        "s": "7",
+        "s": "8",
         "pkt": "7",
         "current": true
       },
