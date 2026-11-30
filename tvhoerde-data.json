@@ -415,8 +415,8 @@
         "rank": 5,
         "name": "TuS Saxonia Münster IV",
         "sp": "",
-        "s": "7",
-        "pkt": "9",
+        "s": "8",
+        "pkt": "12",
         "current": false
       },
       {
@@ -439,7 +439,7 @@
         "rank": 8,
         "name": "TV Westfalia Epe",
         "sp": "▼",
-        "s": "5",
+        "s": "6",
         "pkt": "2",
         "current": false
       },
@@ -512,16 +512,16 @@
         "rank": 7,
         "name": "TV Dortmund-Mengede",
         "sp": "▽",
-        "s": "5",
-        "pkt": "2",
+        "s": "6",
+        "pkt": "4",
         "current": false
       },
       {
         "rank": 8,
         "name": "VfL Telstar Bochum II",
         "sp": "▼",
-        "s": "5",
-        "pkt": "0",
+        "s": "6",
+        "pkt": "1",
         "current": false
       }
     ],
