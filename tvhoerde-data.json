@@ -723,14 +723,14 @@
   },
   "u18m": {
     "league": "NRW-Liga mU18",
-    "rank": 3,
+    "rank": 5,
     "rankTotal": 9,
     "tabelle": [
       {
         "rank": 1,
         "name": "Telekom Post SV Bielefeld",
         "sp": "▲",
-        "s": "6",
+        "s": "7",
         "pkt": "12",
         "current": false
       },
@@ -738,33 +738,33 @@
         "rank": 2,
         "name": "VV Humann Essen",
         "sp": "▲",
-        "s": "6",
-        "pkt": "10",
+        "s": "8",
+        "pkt": "12",
         "current": false
       },
       {
         "rank": 3,
-        "name": "TV Hörde",
+        "name": "FCJ Köln",
         "sp": "▲",
-        "s": "6",
-        "pkt": "10",
-        "current": true
+        "s": "8",
+        "pkt": "12",
+        "current": false
       },
       {
         "rank": 4,
-        "name": "FCJ Köln",
+        "name": "SolingenVolleys",
         "sp": "▲",
-        "s": "6",
-        "pkt": "8",
+        "s": "7",
+        "pkt": "10",
         "current": false
       },
       {
         "rank": 5,
-        "name": "SolingenVolleys",
+        "name": "TV Hörde",
         "sp": "",
-        "s": "6",
-        "pkt": "8",
-        "current": false
+        "s": "8",
+        "pkt": "10",
+        "current": true
       },
       {
         "rank": 6,
@@ -776,25 +776,25 @@
       },
       {
         "rank": 7,
-        "name": "SSF Bonn",
+        "name": "DJK Tusa 06 Düsseldorf",
         "sp": "",
-        "s": "6",
-        "pkt": "2",
+        "s": "8",
+        "pkt": "4",
         "current": false
       },
       {
         "rank": 8,
-        "name": "TuB Bocholt",
+        "name": "SSF Bonn",
         "sp": "",
-        "s": "6",
-        "pkt": "0",
+        "s": "7",
+        "pkt": "2",
         "current": false
       },
       {
         "rank": 9,
-        "name": "DJK Tusa 06 Düsseldorf",
+        "name": "TuB Bocholt",
         "sp": "",
-        "s": "6",
+        "s": "7",
         "pkt": "0",
         "current": false
       }
