@@ -649,53 +649,53 @@
         "rank": 1,
         "name": "VV Humann Essen",
         "sp": "▲",
-        "s": "6",
-        "pkt": "10",
+        "s": "8",
+        "pkt": "14",
         "current": false
       },
       {
         "rank": 2,
         "name": "FCJ Köln",
         "sp": "▲",
-        "s": "6",
-        "pkt": "10",
+        "s": "8",
+        "pkt": "14",
         "current": false
       },
       {
         "rank": 3,
         "name": "SolingenVolleys",
         "sp": "▲",
-        "s": "6",
-        "pkt": "8",
+        "s": "8",
+        "pkt": "10",
         "current": false
       },
       {
         "rank": 4,
         "name": "Meckenheimer SV",
         "sp": "▲",
-        "s": "6",
-        "pkt": "6",
+        "s": "8",
+        "pkt": "8",
         "current": false
       },
       {
         "rank": 5,
-        "name": "Moerser SC",
+        "name": "1. VC Minden",
         "sp": "",
-        "s": "4",
-        "pkt": "4",
+        "s": "8",
+        "pkt": "6",
         "current": false
       },
       {
         "rank": 6,
         "name": "Telekom Post SV Bielefeld",
         "sp": "",
-        "s": "6",
+        "s": "7",
         "pkt": "4",
         "current": false
       },
       {
         "rank": 7,
-        "name": "1. VC Minden",
+        "name": "Moerser SC",
         "sp": "",
         "s": "6",
         "pkt": "4",
@@ -705,7 +705,7 @@
         "rank": 8,
         "name": "Rhein-Sieg Volleys",
         "sp": "",
-        "s": "4",
+        "s": "6",
         "pkt": "2",
         "current": false
       },
@@ -713,8 +713,8 @@
         "rank": 9,
         "name": "TV Hörde",
         "sp": "",
-        "s": "4",
-        "pkt": "0",
+        "s": "5",
+        "pkt": "2",
         "current": true
       }
     ],
@@ -730,8 +730,8 @@
         "rank": 1,
         "name": "Telekom Post SV Bielefeld",
         "sp": "▲",
-        "s": "7",
-        "pkt": "12",
+        "s": "8",
+        "pkt": "14",
         "current": false
       },
       {
@@ -754,8 +754,8 @@
         "rank": 4,
         "name": "SolingenVolleys",
         "sp": "▲",
-        "s": "7",
-        "pkt": "10",
+        "s": "8",
+        "pkt": "12",
         "current": false
       },
       {
@@ -768,14 +768,6 @@
       },
       {
         "rank": 6,
-        "name": "1. VC Minden",
-        "sp": "",
-        "s": "6",
-        "pkt": "4",
-        "current": false
-      },
-      {
-        "rank": 7,
         "name": "DJK Tusa 06 Düsseldorf",
         "sp": "",
         "s": "8",
@@ -783,19 +775,27 @@
         "current": false
       },
       {
-        "rank": 8,
-        "name": "SSF Bonn",
+        "rank": 7,
+        "name": "1. VC Minden",
         "sp": "",
-        "s": "7",
+        "s": "8",
+        "pkt": "4",
+        "current": false
+      },
+      {
+        "rank": 8,
+        "name": "TuB Bocholt",
+        "sp": "",
+        "s": "8",
         "pkt": "2",
         "current": false
       },
       {
         "rank": 9,
-        "name": "TuB Bocholt",
+        "name": "SSF Bonn",
         "sp": "",
-        "s": "7",
-        "pkt": "0",
+        "s": "8",
+        "pkt": "2",
         "current": false
       }
     ],
@@ -811,55 +811,55 @@
         "rank": 1,
         "name": "SolingenVolleys",
         "sp": "▲",
-        "s": "6",
-        "pkt": "12",
+        "s": "8",
+        "pkt": "16",
         "current": false
       },
       {
         "rank": 2,
-        "name": "SSF Bonn",
+        "name": "VV Humann Essen",
         "sp": "▲",
-        "s": "6",
-        "pkt": "8",
+        "s": "8",
+        "pkt": "12",
         "current": false
       },
       {
         "rank": 3,
-        "name": "VV Humann Essen",
+        "name": "SSF Bonn",
         "sp": "▲",
-        "s": "6",
-        "pkt": "8",
+        "s": "8",
+        "pkt": "12",
         "current": false
       },
       {
         "rank": 4,
         "name": "Telekom Post SV Bielefeld",
         "sp": "▲",
-        "s": "6",
-        "pkt": "8",
+        "s": "8",
+        "pkt": "10",
         "current": false
       },
       {
         "rank": 5,
         "name": "TuB Bocholt",
         "sp": "",
-        "s": "6",
-        "pkt": "6",
+        "s": "8",
+        "pkt": "8",
         "current": false
       },
       {
         "rank": 6,
         "name": "FCJ Köln",
         "sp": "",
-        "s": "6",
-        "pkt": "6",
+        "s": "8",
+        "pkt": "8",
         "current": false
       },
       {
         "rank": 7,
         "name": "DJK Tusa 06 Düsseldorf",
         "sp": "",
-        "s": "6",
+        "s": "8",
         "pkt": "4",
         "current": false
       },
@@ -867,7 +867,7 @@
         "rank": 8,
         "name": "Rhein-Sieg Volleys",
         "sp": "",
-        "s": "6",
+        "s": "8",
         "pkt": "2",
         "current": false
       },
@@ -875,7 +875,7 @@
         "rank": 9,
         "name": "TV Hörde",
         "sp": "",
-        "s": "6",
+        "s": "8",
         "pkt": "0",
         "current": true
       }
