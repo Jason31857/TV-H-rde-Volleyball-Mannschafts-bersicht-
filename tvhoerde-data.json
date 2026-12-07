@@ -642,7 +642,7 @@
   },
   "u20m": {
     "league": "NRW-Liga mU20",
-    "rank": 9,
+    "rank": 8,
     "rankTotal": 9,
     "tabelle": [
       {
@@ -679,7 +679,7 @@
       },
       {
         "rank": 5,
-        "name": "1. VC Minden",
+        "name": "Telekom Post SV Bielefeld",
         "sp": "",
         "s": "8",
         "pkt": "6",
@@ -687,10 +687,10 @@
       },
       {
         "rank": 6,
-        "name": "Telekom Post SV Bielefeld",
+        "name": "1. VC Minden",
         "sp": "",
-        "s": "7",
-        "pkt": "4",
+        "s": "8",
+        "pkt": "6",
         "current": false
       },
       {
@@ -703,19 +703,19 @@
       },
       {
         "rank": 8,
+        "name": "TV Hörde",
+        "sp": "",
+        "s": "6",
+        "pkt": "2",
+        "current": true
+      },
+      {
+        "rank": 9,
         "name": "Rhein-Sieg Volleys",
         "sp": "",
         "s": "6",
         "pkt": "2",
         "current": false
-      },
-      {
-        "rank": 9,
-        "name": "TV Hörde",
-        "sp": "",
-        "s": "5",
-        "pkt": "2",
-        "current": true
       }
     ],
     "spiele": [],
