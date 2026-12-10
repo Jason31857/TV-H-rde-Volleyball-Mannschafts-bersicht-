@@ -383,24 +383,24 @@
         "rank": 1,
         "name": "SV Blau-Weiß Aasee II",
         "sp": "▲",
-        "s": "7",
-        "pkt": "19",
+        "s": "8",
+        "pkt": "20",
         "current": false
       },
       {
         "rank": 2,
-        "name": "VC Marl",
+        "name": "SG Everswinkel-Sendenhorst",
         "sp": "△",
-        "s": "7",
-        "pkt": "17",
+        "s": "8",
+        "pkt": "18",
         "current": false
       },
       {
         "rank": 3,
-        "name": "SG Everswinkel-Sendenhorst",
+        "name": "VC Marl",
         "sp": "",
         "s": "7",
-        "pkt": "16",
+        "pkt": "17",
         "current": false
       },
       {
